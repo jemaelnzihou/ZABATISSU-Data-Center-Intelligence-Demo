@@ -1,4 +1,4 @@
-[Data_Center_Intelligence_Demo](Data_Center_Intelligence_Demo.png)
+[Data_Center_Intelligence_Demo](https://github.com/jemaelnzihou/ZABATISSU-Data-Center-Intelligence-Demo/blob/main/Data_Center_Intelligence_Demo.png)
 
 # **ZABATISSU-Data-Center-Intelligence-Demo**
 AI-assisted data center intelligence platform integrating energy efficiency, infrastructure analytics, machine learning, Power BI and financial investment decision support. Developed by ZABATISSU.
