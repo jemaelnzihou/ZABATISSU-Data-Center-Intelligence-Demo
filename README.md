@@ -1,8 +1,6 @@
-## ZABATISSU Data Center Intelligence — Demo
-
+# **ZABATISSU-Data-Center-Intelligence-Demo**
 ![Data Center Intelligence Demo](./Data_Center_Intelligence_Demo.png)
 
-# **ZABATISSU-Data-Center-Intelligence-Demo**
 AI-assisted data center intelligence platform integrating energy efficiency, infrastructure analytics, machine learning, Power BI and financial investment decision support. Developed by ZABATISSU.
 
 ## **STRUCTURE**
@@ -40,8 +38,6 @@ The platform integrates energy efficiency monitoring, equipment anomaly detectio
 ## Executive Performance Dashboard
 
 ![Executive Performance Dashboard](./Executive%20Dashboard.png)
-
-![ZABATISSU Executive Dashboard](assets/executive-overview.png)
 
 ## Core Capabilities
 
