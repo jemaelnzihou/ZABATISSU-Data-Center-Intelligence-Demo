@@ -1,0 +1,54 @@
+# ==========================================
+# ZABATISSU COMMERCIAL PRODUCT PROTECTION
+# ==========================================
+
+# Power BI proprietary files
+*.pbix
+*.pbit
+*.pbip
+*.pbir
+*.tmdl
+
+# Proprietary Python application
+app.py
+analytics.py
+src/
+private/
+commercial/
+
+# Credentials and authentication
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Customer and operational data
+data/
+uploads/
+exports/
+*.csv
+*.xlsx
+*.db
+*.sqlite
+
+# Machine learning models
+*.pkl
+*.joblib
+*.onnx
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+
+# Backups and logs
+backups/
+*.bak
+*.log
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
