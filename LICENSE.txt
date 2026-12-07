@@ -1,0 +1,17 @@
+# ZABATISSU — Proprietary Demonstration Notice
+
+Copyright © 2026 ZABATISSU LLC. All rights reserved.
+
+The original ZABATISSU Data Center Intelligence demonstration materials are provided for public viewing and evaluation.
+
+No commercial distribution, resale, redistribution, or reproduction beyond applicable legal permissions is authorized without prior written permission from the applicable rights holder.
+
+The public demonstration does not grant a license to the underlying proprietary software, analytics engine, commercial dashboards or associated intellectual property.
+
+Third-party libraries, technologies and components remain subject to their respective licenses.
+
+The demonstration is provided without warranties. Synthetic data and financial projections are illustrative and do not guarantee operational or financial outcomes.
+
+ZABATISSU LLC
+Data Center Intelligence — Demonstration Edition
+Version 1.0
